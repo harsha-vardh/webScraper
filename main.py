@@ -14,6 +14,7 @@ class NLTKInitializer:
     @staticmethod
     def initialize():
         nltk.download('punkt')
+        nltk.download('punkt_tab', quiet=True)
         nltk.download('stopwords')
 
 
